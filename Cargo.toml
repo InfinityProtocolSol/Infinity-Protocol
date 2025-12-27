@@ -1,0 +1,14 @@
+[package]
+name = "pump_fee_buyback"
+version = "0.1.0"
+description = "Pump.fun fee to buyback Solana program"
+edition = "2025"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[features]
+no-entrypoint = []
+
+[dependencies]
+anchor-lang = "0.29.0"
